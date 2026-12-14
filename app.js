@@ -45,13 +45,15 @@ async function fetchQuantumNumbers() {
     if (!response.ok) throw new Error("Quantum API network error");
     const json = await response.json();
 
-    const numbers = extractNumbersFromQrn(json.qrn, 6);
+    const qrnData = json.qrn ?? json.result?.qrn;
+    const numbers = extractNumbersFromQrn(qrnData, 6);
 
     if (!Array.isArray(numbers) || numbers.length < 6) {
-        throw new Error("Invalid or insufficient hex data in result.qrn");
+        throw new Error("Invalid or insufficient hex data in qrn");
     }
     return numbers;
 }
+
 
 async function performDivination() {
     const statusEl = document.getElementById('status');
