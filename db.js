@@ -795,3 +795,4 @@ const HEXAGRAM_DATA = {
             6: "Drinking wine in trust: but wet your head and lose position."
         }
     }
+}
