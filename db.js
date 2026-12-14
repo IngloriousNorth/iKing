@@ -741,4 +741,57 @@ const HEXAGRAM_DATA = {
         lines: {
             1: "Not going out of door or courtyard; no blame.",
             2: "Not going out of inner gate or courtyard; ill fortune.",
-            3: "He who knows no limitation will lament; no blame t
+            3: "He who knows no limitation will lament; no blame to others.",
+            4: "Contented limitation; success.",
+            5: "Sweet limitation; good fortune, advance brings praise.",
+            6: "Bitter limitation; perseverance brings ill fortune, repentance ends blame."
+        }
+    },
+    61: {
+        name: "Chung Fu", title: "Inner Truth",
+        judgment: "Inner Truth. Pigs and fishes bring good fortune. Advantage in crossing great stream. Perseverance.",
+        lines: {
+            1: "Preparedness brings good fortune; secret motives bring unrest.",
+            2: "Crane calling in shade, young answers; I have a fine goblet, share with thee.",
+            3: "Finds a companion; beats drum, stops, weeps, sings.",
+            4: "Moon nearly full; horse goes astray, no blame.",
+            5: "Possesses truth that binds together; no blame.",
+            6: "Cock's crow climbing to heaven; perseverance brings ill fortune."
+        }
+    },
+    62: {
+        name: "Hsiao Kuo", title: "Preponderance of the Small",
+        judgment: "Preponderance of the Small. Success. Perseverance advantage. Small things may be done, not great. Flying bird brings message.",
+        lines: {
+            1: "Bird in flight brings ill fortune.",
+            2: "Passes ancestor, meets ancestress; meets prince, no blame.",
+            3: "Taking no precaution, struck from behind; ill fortune.",
+            4: "No blame, meets requirement without excess; going brings danger, beware.",
+            5: "Dense clouds, no rain from western borders; prince shoots arrow, hits in cave.",
+            6: "Passing without meeting; flying bird caught, calamity and error."
+        }
+    },
+    63: {
+        name: "Chi Chi", title: "After Completion",
+        judgment: "After Completion; small success is gained. Correct persistence keeps what is attained.",
+        lines: {
+            1: "Brake thy wheels; wet not thy tail in vain.",
+            2: "Illustrated virtue without stain.",
+            3: "Do not pursue; six days bring back again.",
+            4: "Be cautious; let not armed force constrain.",
+            5: "Small offerings win what lavish gifts disdain.",
+            6: "Wet head in stream: position lost through pain."
+        }
+    },
+    64: {
+        name: "Wei Chi", title: "Before Completion",
+        judgment: "Before Completion; watch the stream. The little fox gets wet; ruin the scheme!",
+        lines: {
+            1: "The little fox gets his tail wet: humiliation.",
+            2: "Braking wheels: constancy brings liberation.",
+            3: "Crossing incomplete: advance brings degradation.",
+            4: "Firmness prevails; away goes hesitation.",
+            5: "Glorious light shines forth in manifestation.",
+            6: "Drinking wine in trust: but wet your head and lose position."
+        }
+    }
