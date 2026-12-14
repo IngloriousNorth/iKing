@@ -1,3 +1,119 @@
+:root {
+            --bg: #f8f9fa;
+            --card-bg: #ffffff;
+            --accent: #d4af37; /* Metallic Gold */
+            --accent-dark: #b89628;
+            --text: #1a1a1a;
+            --muted: #6c757d;
+            --changing: #c59b27; /* Rich Gold for changing lines */
+            --border: #e9ecef;
+        }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+        h1, h2, h3, h4 {
+            color: var(--text);
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+        h1 {
+            letter-spacing: -0.5px;
+        }
+        .card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            background: #1a1a1a;
+            color: var(--accent);
+            border: 1px solid var(--accent);
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 0.8rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .btn:hover {
+            background: var(--accent);
+            color: #000;
+        }
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            background: #1a1a1a;
+            color: var(--accent);
+        }
+        .dual-hexagrams {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin: 1.5rem 0;
+        }
+        .hex-box {
+            text-align: center;
+            flex: 1;
+            min-width: 220px;
+        }
+        .hexagram-container {
+            display: flex;
+            flex-direction: column-reverse; /* Line 1 bottom, Line 6 top */
+            gap: 8px;
+            width: 180px;
+            margin: 1rem auto;
+        }
+        .line-row {
+            height: 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .line-solid {
+            background-color: #1a1a1a;
+            width: 100%;
+            height: 100%;
+            border-radius: 2px;
+        }
+        .line-broken {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            height: 100%;
+        }
+        .line-broken span {
+            background-color: #1a1a1a;
+            width: 45%;
+            height: 100%;
+            border-radius: 2px;
+        }
+        .changing .line-solid, .changing .line-broken span {
+            background-color: var(--accent) !important;
+        }
+        .original-top-box {
+            background: rgba(212, 175, 55, 0.08);
+            border-left: 3px solid var(--accent);
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 0 6px 6px 0;
+        }
+        .lines-list-box {
+            border-left: 3px solid var(--border);
+            padding-left: 1rem;
+            margin: 1rem 0;
+        }
         .line-item {
             margin-bottom: 0.75rem;
             font-size: 0.95rem;
