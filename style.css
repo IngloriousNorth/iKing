@@ -1,0 +1,26 @@
+        .line-item {
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            padding: 0.4rem 0.6rem;
+            border-radius: 4px;
+        }
+        .line-item.is-changing-line {
+            background: rgba(212, 175, 55, 0.12);
+            border-left: 3px solid var(--accent);
+            font-weight: 600;
+        }
+        .line-badge {
+            font-size: 0.8rem;
+            font-weight: bold;
+            color: var(--muted);
+            margin-right: 0.5rem;
+        }
+        .line-item.is-changing-line .line-badge {
+            color: var(--accent-dark);
+        }
+        .meta {
+            font-size: 0.85rem;
+            color: var(--muted);
+            word-break: break-all;
+        }
